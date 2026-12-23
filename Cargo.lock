@@ -69,9 +69,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sigv4"
-version = "1.7.0"
+version = "1.7.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "662b23f91d63437d26325d075a7415106cc5d92f5ae9a0352bbf76bf72dfd73c"
+checksum = "cc0965153de30a2a1e07b331cc1b2007cb420dafbdf94ce92dd2faf9d18e8e5b"
 dependencies = [
  "aws-credential-types",
  "aws-smithy-http",
@@ -678,7 +678,7 @@ dependencies = [
 [[package]]
 name = "harmonia-store-content-address"
 version = "3.3.0"
-source = "git+https://github.com/nix-community/harmonia#51ceb6395b2386a8f819e601b11616c657fcca50"
+source = "git+https://github.com/nix-community/harmonia#4d0dcdf60912145cd294d9fab30f662ca016a1db"
 dependencies = [
  "data-encoding",
  "derive_more",
@@ -691,7 +691,7 @@ dependencies = [
 [[package]]
 name = "harmonia-store-nar-info"
 version = "3.3.0"
-source = "git+https://github.com/nix-community/harmonia#51ceb6395b2386a8f819e601b11616c657fcca50"
+source = "git+https://github.com/nix-community/harmonia#4d0dcdf60912145cd294d9fab30f662ca016a1db"
 dependencies = [
  "harmonia-store-content-address",
  "harmonia-store-path",
@@ -707,7 +707,7 @@ dependencies = [
 [[package]]
 name = "harmonia-store-path"
 version = "3.3.0"
-source = "git+https://github.com/nix-community/harmonia#51ceb6395b2386a8f819e601b11616c657fcca50"
+source = "git+https://github.com/nix-community/harmonia#4d0dcdf60912145cd294d9fab30f662ca016a1db"
 dependencies = [
  "derive_more",
  "harmonia-utils-base-encoding",
@@ -720,7 +720,7 @@ dependencies = [
 [[package]]
 name = "harmonia-store-path-info"
 version = "3.3.0"
-source = "git+https://github.com/nix-community/harmonia#51ceb6395b2386a8f819e601b11616c657fcca50"
+source = "git+https://github.com/nix-community/harmonia#4d0dcdf60912145cd294d9fab30f662ca016a1db"
 dependencies = [
  "harmonia-store-content-address",
  "harmonia-store-path",
@@ -734,7 +734,7 @@ dependencies = [
 [[package]]
 name = "harmonia-utils-base-encoding"
 version = "0.0.0-alpha.0"
-source = "git+https://github.com/nix-community/harmonia#51ceb6395b2386a8f819e601b11616c657fcca50"
+source = "git+https://github.com/nix-community/harmonia#4d0dcdf60912145cd294d9fab30f662ca016a1db"
 dependencies = [
  "data-encoding",
  "derive_more",
@@ -744,7 +744,7 @@ dependencies = [
 [[package]]
 name = "harmonia-utils-hash"
 version = "0.0.0-alpha.0"
-source = "git+https://github.com/nix-community/harmonia#51ceb6395b2386a8f819e601b11616c657fcca50"
+source = "git+https://github.com/nix-community/harmonia#4d0dcdf60912145cd294d9fab30f662ca016a1db"
 dependencies = [
  "aws-lc-rs",
  "blake3",
@@ -762,7 +762,7 @@ dependencies = [
 [[package]]
 name = "harmonia-utils-signature"
 version = "3.3.0"
-source = "git+https://github.com/nix-community/harmonia#51ceb6395b2386a8f819e601b11616c657fcca50"
+source = "git+https://github.com/nix-community/harmonia#4d0dcdf60912145cd294d9fab30f662ca016a1db"
 dependencies = [
  "data-encoding",
  "ed25519-dalek",
